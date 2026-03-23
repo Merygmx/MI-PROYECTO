@@ -1,4 +1,4 @@
---Ejercicio 27--
+--Ejercicio 28--
 {- Es un ejemplo de arbol en Haskell -}
 data Arbol a = Vacio | Nodo a [Arbol a] deriving Show
 
